@@ -25,6 +25,19 @@
   pagebox=cropbox,         % use the source PDF's CropBox if present
 ]{cover/183365_Stolzle_R_OMS_v04Front.pdf}
 
+% back of front cover description
+\cleardoublepage
+\thispagestyle{empty}
+\vspace*{0.18\textheight}
+\begin{center}
+  {\Large\bfseries About the Cover}\par\vspace{1.5\baselineskip}
+  \begin{minipage}{0.72\textwidth}
+    \itshape
+    The cover envisions continuum soft robotic manipulators — modeled after invertebrates such as octopus tentacles — operating in human-centric environments and assisting people with activities of daily living (e.g., hair brushing and toothbrushing) while ensuring safety via their inherent compliance. Controlling these systems is challenging because of their effectively infinite degrees of freedom and distributed actuation, so this thesis focuses on dynamical models that predict the robot’s future motion and shape; the translucent silhouettes symbolize these forecasts. We target control-friendly dynamics with explicit physical structure—such as control-affine Euler–Lagrange equations—hence the portrait of Joseph-Louis Lagrange. Our approach fuses physics-based and data-driven methods, embedding priors like damped harmonic oscillators (shown as spring–damper elements) into modern neural networks (suggested by the neuron motif in the background).
+  \end{minipage}
+\end{center}
+\vfill
+
 % Start your real page numbering after the front insert (optional)
 %\pagenumbering{roman}      % or arabic, as you prefer
 
