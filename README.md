@@ -12,6 +12,7 @@
 - Thesis (DOI): <https://doi.org/10.4233/uuid:24c1f667-8fd6-431a-bb78-11d22f8cb3da>
 - TU Delft Repository Page: <https://research.tudelft.nl/en/publications/safe-yet-precise-soft-robots-incorporating-physics-into-learned-m>
 - Associated Data (DOI): <https://doi.org/10.4121/A9EE4280-4EF1-4C2B-BCEF-526CD50292A9>
+- Thesis Defense Recording: <https://nmclive.tudelft.nl/mediasite/play/0f8b5dc93d3c4ff69013b102773eadb31d>
 
 ## 🔍 Abstract
 
